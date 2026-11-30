@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Felipe Soto-Aguilar | Portafolio de Análisis de Datos</title>
-<meta name="description" content="Analista de datos con cinco años de experiencia en consultoría y más de 100 clientes internacionales. SQL, Power BI, DAX, Excel y Python.">
+<meta name="description" content="Analista de datos con cinco años de experiencia en consultoría y más de 100 clientes internacionales. Power BI, SQL, DAX, Excel y Python. Inglés C2.">
 <meta property="og:title" content="Felipe Soto-Aguilar | Portafolio de Análisis de Datos">
 <meta property="og:description" content="Análisis, visualización y automatización de datos para clientes internacionales.">
 <meta property="og:type" content="website">
@@ -160,7 +160,7 @@
 
   <aside class="rail">
     <h1>Felipe Soto-Aguilar</h1>
-    <p class="role">Analista de datos, radicado en Valparaíso, Chile</p>
+    <p class="role">Analista de datos, radicado en Valparaíso, Chile.<br>Inglés C2. Disponible para trabajo remoto o híbrido.</p>
     <a class="button" href="CV Analista de Datos.pdf" download>Descargar CV (PDF)</a>
     <ul class="contact">
       <li><a href="mailto:felipe.andres221@gmail.com">Correo<small>felipe.andres221@gmail.com</small></a></li>
@@ -173,7 +173,7 @@
     <section id="about" aria-label="Sobre mí">
       <p class="lead">Del dato desordenado a la decisión.</p>
       <p class="intro">
-        Cinco años de experiencia en consultoría en análisis, visualización y automatización de datos, trabajando con bases de datos financieras y con clientes de salud, finanzas y tecnología. Combino SQL, Power BI y Excel con el uso práctico de inteligencia artificial para limpiar, modelar y presentar datos con claridad.
+        Cinco años de experiencia en consultoría en análisis, visualización y automatización de datos, trabajando con bases de datos financieras y con clientes de salud, finanzas y tecnología. Combino SQL, Power BI, Excel y Python con el uso práctico de inteligencia artificial para limpiar, modelar y presentar datos con claridad.
       </p>
       <dl class="figures">
         <div class="pair"><dt>años en analítica</dt><dd>5+</dd></div>
@@ -185,50 +185,46 @@
       <h2 id="skills-title">Habilidades</h2>
       <dl class="rows">
         <div class="row"><dt>Avanzado</dt><dd>SQL, Power BI, DAX, Excel (Tablas Dinámicas, Power Query, Macros), visualización de datos</dd></div>
-        <div class="row"><dt>Intermedio</dt><dd>Python y sus librerías de datos</dd></div>
-        <div class="row"><dt>En aprendizaje</dt><dd>R, n8n</dd></div>
+        <div class="row"><dt>Intermedio</dt><dd>Python (pandas, matplotlib), con foco en análisis de datos y estadística</dd></div>
+        <div class="row"><dt>En aprendizaje</dt><dd>R (estadística), n8n</dd></div>
         <div class="row"><dt>IA y automatización</dt><dd>Uso práctico de IA en análisis, prompt engineering, conexiones MCP creadas en Visual Studio Code</dd></div>
         <div class="row"><dt>Herramientas de trabajo</dt><dd>Microsoft Office, Outlook, Teams, SharePoint, OneDrive, Zoom, Google Workspace</dd></div>
       </dl>
     </section>
 
     <section id="projects" aria-labelledby="projects-title">
-      <h2 id="projects-title">Proyecto destacado</h2>
-      <article class="project">
-        <h3>Creación de base de datos y web scraping</h3>
-        <p class="stack">Power BI, DAX, Excel, fuentes JSON y HTML</p>
-        <p>Lideré un equipo multirregional de India, Rumania y China en un proyecto de web scraping para un cliente internacional. Extrajimos archivos JSON y HTML y los consolidamos en una base de datos estructurada.</p>
-        <p>Hoy el cliente puede filtrar su base de datos de productos y sedes según sus necesidades.</p>
-        <p class="links"><a href="https://github.com/felipesotoaguilar" rel="noopener">Ver más proyectos en GitHub</a></p>
+      <h2 id="projects-title">Proyectos de portafolio</h2>
+      <p class="small-note" style="margin-top:0">Proyectos con datos sintéticos, desarrollados en el Career Accelerator Data to Work.</p>
 
-        <!--
-          IMAGEN: sube tu captura del gráfico o dashboard a una carpeta "images" de este repositorio
-          y llámala project-dashboard.png. Si el archivo no existe, este bloque se oculta solo.
-          Usa solo datos anonimizados o que no sean confidenciales.
-        -->
-        <figure class="shot">
-          <img src="images/project-dashboard.png" alt="Vista previa del dashboard del proyecto de base de datos y web scraping" loading="lazy" onerror="this.closest('figure').remove()">
-          <figcaption>Vista previa del dashboard, con datos anonimizados.</figcaption>
-        </figure>
+      <article class="project" style="margin-top:1.75rem">
+        <h3>Análisis comercial con Python</h3>
+        <p class="stack">Python, pandas, matplotlib, Excel</p>
+        <p>Unifiqué 6 archivos Excel con errores (duplicados, IDs inválidos, cantidades imposibles) en una base de 1.800 ventas, reconstruyendo cada dato con reglas documentadas y marcando todas las estimaciones.</p>
+        <p>Hallazgo: las ventas del primer trimestre cayeron 8,7 % mientras la meta había bajado 9,8 %, por lo que el cumplimiento se veía en torno al 100 %.</p>
+        <p class="links"><a href="https://github.com/felipesotoaguilar/proyecto-python-analisis-comercial" rel="noopener">Ver repositorio</a></p>
       </article>
 
-      <!--
-        PARA AGREGAR OTRO PROYECTO: copia el bloque de abajo (sin los símbolos de comentario), pégalo justo aquí y edita el texto.
-        Para una imagen que ya está en otro de tus repositorios, usa su dirección "raw":
-        https://raw.githubusercontent.com/felipesotoaguilar/NOMBRE-DEL-REPOSITORIO/main/ruta/imagen.png
+      <article class="project" style="margin-top:2.5rem">
+        <h3>Análisis de cartera de créditos (FinCore)</h3>
+        <p class="stack">MySQL</p>
+        <p>Diseñé el esquema y validé los datos de una cartera de créditos. Construí vistas, una función, un trigger de auditoría, procedimientos almacenados e índices, comprobados con EXPLAIN.</p>
+        <p>Hallazgo: 6 pagos con fecha anterior al otorgamiento del préstamo.</p>
+        <p class="links"><a href="https://github.com/felipesotoaguilar/proyecto-sql-fincore" rel="noopener">Ver repositorio</a></p>
+      </article>
 
-        <article class="project" style="margin-top:2.5rem">
-          <h3>Título del proyecto</h3>
-          <p class="stack">Herramientas usadas</p>
-          <p>Qué fue el proyecto y qué problema resolvió.</p>
-          <p>El resultado, con un número si lo tienes.</p>
-          <p class="links"><a href="https://github.com/felipesotoaguilar/NOMBRE-DEL-REPOSITORIO" rel="noopener">Ver repositorio</a></p>
-          <figure class="shot">
-            <img src="images/segundo-proyecto.png" alt="Describe lo que muestra el gráfico" loading="lazy" onerror="this.closest('figure').remove()">
-            <figcaption>Breve descripción.</figcaption>
-          </figure>
-        </article>
-      -->
+      <article class="project" style="margin-top:2.5rem">
+        <h3>Dashboard financiero: real vs. presupuesto</h3>
+        <p class="stack">Power BI</p>
+        <p>Dashboard de ingresos, costos y gastos con comparación entre real y presupuesto, evolución mensual, ranking de centros de costo y estado de resultados.</p>
+        <p class="links"><a href="https://github.com/felipesotoaguilar/resumen-ejecutivo-powerbi" rel="noopener">Ver repositorio</a></p>
+      </article>
+
+      <article class="project" style="margin-top:2.5rem">
+        <h3>Dashboard empresarial en Excel con macros</h3>
+        <p class="stack">Excel, Power Query, Power Pivot, VBA</p>
+        <p>Dashboard con tablas dinámicas, modelado de datos y automatización con macros, con exportación del reporte a PDF mediante un botón.</p>
+        <p class="links"><a href="https://github.com/felipesotoaguilar/excel-macros-modelado-y-visualizacion" rel="noopener">Ver repositorio</a></p>
+      </article>
     </section>
 
     <section id="experience" aria-labelledby="experience-title">
@@ -239,9 +235,11 @@
           <dd>
             <strong>Senior Business Analyst</strong> <span class="org">en Evalueserve, Viña del Mar</span>
             <ul>
-              <li>Lideré y ejecuté proyectos de Business Analytics de principio a fin, trabajando con grandes volúmenes de información.</li>
+              <li>Ejecuté proyectos de Business Analytics de principio a fin, trabajando con grandes volúmenes de información.</li>
               <li>Gestioné y desarrollé soluciones de análisis de datos e investigación para más de 100 clientes internacionales de distintas industrias.</li>
               <li>Desarrollé análisis avanzados con Excel, consultas SQL y Power BI mediante modelamiento de datos, automatización y dashboards.</li>
+              <li>Participé, junto a equipos de India, Rumania y China, en un proyecto de web scraping para un cliente internacional (archivos JSON y HTML), consolidando una base de datos que el cliente filtra por producto y sede.</li>
+              <li>Como workflow manager, creé un agente con IA (Claude) que generaba y enviaba automáticamente las pipelines de trabajo antes del cierre de cada manager, sin depender de la entrega manual de otros centros.</li>
             </ul>
           </dd>
         </div>
@@ -261,14 +259,14 @@
     <section id="education" aria-labelledby="education-title">
       <h2 id="education-title">Formación y certificaciones</h2>
       <dl class="rows">
-        <div class="row"><dt>2025 a 2026</dt><dd><strong>Career Accelerator in Data Analysis - Data to Work</strong> <span class="org">IPS DATAX</span><p>SQL, Power BI, Python y estadística, con proyectos aplicados a finanzas y bases de datos.</p></dd></div>
+        <div class="row"><dt>2025 a 2026</dt><dd><strong>Career Accelerator in Data Analysis - Data to Work</strong> <span class="org">IPS DATAX</span><p>Excel, Python y Power BI completados; SQL y Estadística Aplicada (Excel, Python y R) en curso. Proyectos aplicados a finanzas, ventas y bases de datos.</p></dd></div>
         <div class="row"><dt>2025</dt><dd><strong>McKinsey.org Forward Program</strong> <span class="org">McKinsey &amp; Company</span></dd></div>
         <div class="row"><dt>2025</dt><dd><strong>Business Analysis Fundamentals, IIBA endorsed</strong> <span class="org">The BA Guide</span></dd></div>
         <div class="row"><dt>2025</dt><dd><strong>AI Fluency Framework, Foundations, and Prompt Engineering</strong> <span class="org">Anthropic</span></dd></div>
         <div class="row"><dt>2024</dt><dd><strong>Agile Fundamentals, including Scrum and Kanban</strong> <span class="org">Udemy</span></dd></div>
         <div class="row"><dt>2009 a 2013</dt><dd><strong>Traducción Inglés - Español</strong> <span class="org">Pontificia Universidad Católica de Valparaíso</span></dd></div>
       </dl>
-      <p class="small-note">Idiomas: español (nativo), inglés (avanzado/profesional).</p>
+      <p class="small-note">Idiomas: español (nativo), inglés (C2).</p>
     </section>
   </main>
 
